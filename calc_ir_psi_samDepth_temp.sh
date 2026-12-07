@@ -1,5 +1,5 @@
 module load SAMtools
-ml python3
+module load python3
 
 bed=CD19_gene_coords.bed
 
